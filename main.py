@@ -1,10 +1,10 @@
-"""Burnt rice rescue entry, final set v3: raw onion absorbs smell."""
+"""Burnt rice rescue entry, final set v4: bread slice absorbs smell."""
 
 import os
 
-ENTRY = """1) Don't stir; move the pot off the heat at once.
-2) Scoop clean top rice into a bowl, leaving the scorched layer behind.
-3) Bury half a raw onion in it, cover 10 min, remove onion, fluff."""
+ENTRY = """1) Never scrape the bottom; take the pot off the heat.
+2) Transfer only the pale top rice to a clean bowl.
+3) Bread slice on top, lid on 5 min; remove bread, fork-fluff, serve."""
 
 
 def main():
