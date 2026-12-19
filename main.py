@@ -1,10 +1,10 @@
-"""Burnt rice rescue entry, final set v4: bread slice absorbs smell."""
+"""Burnt rice rescue entry, final set v5 champion: cold towel, leave layer, bread."""
 
 import os
 
-ENTRY = """1) Never scrape the bottom; take the pot off the heat.
-2) Transfer only the pale top rice to a clean bowl.
-3) Bread slice on top, lid on 5 min; remove bread, fork-fluff, serve."""
+ENTRY = """1) Off heat: set pot on a cold wet towel 2 min; don't stir.
+2) Spoon top rice into a wide bowl, stopping 1cm above the scorch.
+3) Bread slice on top, lid 5 min; discard bread, fork-fluff."""
 
 
 def main():
