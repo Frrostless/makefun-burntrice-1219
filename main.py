@@ -1,10 +1,10 @@
-"""Burnt rice rescue entry, final set v2: cold bath plus lemon."""
+"""Burnt rice rescue entry, final set v3: raw onion absorbs smell."""
 
 import os
 
-ENTRY = """1) Stop cooking: set the pot base in cold sink water 2 min; don't stir.
-2) Scoop only the pale top rice into a wide bowl.
-3) Toss gently with 1 tsp lemon juice and a fork; serve fluffy."""
+ENTRY = """1) Don't stir; move the pot off the heat at once.
+2) Scoop clean top rice into a bowl, leaving the scorched layer behind.
+3) Bury half a raw onion in it, cover 10 min, remove onion, fluff."""
 
 
 def main():
